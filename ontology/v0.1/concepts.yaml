@@ -1,0 +1,312 @@
+concepts:
+  - id: 1e6e9888-b149-40ea-8bb0-17dcdafc7e84
+    slug: vectors-and-vector-operations
+    display_name: Vectors and Vector Operations
+    domain: [mathematics, linear_algebra]
+    aliases: [Vectors, Vector arithmetic, Coordinate vectors]
+    estimated_hours: 2.0
+    difficulty: beginner
+    competencies:
+      - Represent vectors in coordinate form and geometric form.
+      - Compute vector addition, scalar multiplication, and linear scaling.
+      - Interpret vectors as data records, displacements, and feature columns.
+    mastery_checks:
+      - Solve at least 20 vector arithmetic exercises without arithmetic or notation errors.
+      - Write a short Python function that adds and scales vectors represented as lists.
+    dependencies: []
+    is_core: true
+    is_emerging: false
+    evidence_sources: [src_mit_1806, src_strang_ila_6e, src_axler_ladr_4e]
+
+  - id: 5f3b43b1-39a8-4c01-af14-7a4f73cce69b
+    slug: linear-combinations-and-span
+    display_name: Linear Combinations and Span
+    domain: [mathematics, linear_algebra]
+    aliases: [Span, Linear combination, Generated subspace]
+    estimated_hours: 3.0
+    difficulty: beginner
+    competencies:
+      - Express vectors as linear combinations of other vectors when possible.
+      - Determine whether a set of vectors spans a target vector or space.
+      - Explain span as the set of all reachable linear combinations.
+    mastery_checks:
+      - Solve 15 span membership problems using equations or row reduction.
+      - Explain why span is central to least squares, factor models, and basis construction.
+    dependencies:
+      - target_id: 1e6e9888-b149-40ea-8bb0-17dcdafc7e84
+        target_slug: vectors-and-vector-operations
+        edge_type: hard_prereq
+        justification: Linear combinations are built from vector addition and scalar multiplication.
+    is_core: true
+    is_emerging: false
+    evidence_sources: [src_mit_1806, src_strang_ila_6e, src_axler_ladr_4e]
+
+  - id: 058f340f-2bf8-4061-b559-a0aafaa4f5b1
+    slug: systems-of-linear-equations
+    display_name: Systems of Linear Equations
+    domain: [mathematics, linear_algebra]
+    aliases: [Linear systems, Simultaneous linear equations]
+    estimated_hours: 3.0
+    difficulty: beginner
+    competencies:
+      - Translate a system of equations into matrix and vector notation.
+      - Identify consistent, inconsistent, underdetermined, and overdetermined systems.
+      - Connect solution sets to intersections of lines, planes, and hyperplanes.
+    mastery_checks:
+      - Classify 20 small systems by solution structure.
+      - Explain how linear systems appear in regression, portfolio constraints, and calibration.
+    dependencies:
+      - target_id: 5f3b43b1-39a8-4c01-af14-7a4f73cce69b
+        target_slug: linear-combinations-and-span
+        edge_type: hard_prereq
+        justification: Solving a linear system asks whether a target vector lies in a span of columns.
+    is_core: true
+    is_emerging: false
+    evidence_sources: [src_mit_1806, src_strang_ila_6e, src_axler_ladr_4e]
+
+  - id: 25a12545-e417-4fc1-854e-34da74e76ced
+    slug: matrix-notation-and-multiplication
+    display_name: Matrix Notation and Multiplication
+    domain: [mathematics, linear_algebra]
+    aliases: [Matrices, Matrix multiplication, Matrix-vector products]
+    estimated_hours: 3.0
+    difficulty: beginner
+    competencies:
+      - Represent linear systems as matrix-vector equations.
+      - Compute matrix-vector and matrix-matrix products by hand.
+      - Interpret matrix multiplication as composition of linear actions.
+    mastery_checks:
+      - Compute 25 matrix-vector and matrix-matrix products with dimension checks.
+      - Implement matrix-vector multiplication in Python without external libraries.
+    dependencies:
+      - target_id: 1e6e9888-b149-40ea-8bb0-17dcdafc7e84
+        target_slug: vectors-and-vector-operations
+        edge_type: hard_prereq
+        justification: Matrix-vector multiplication is defined through scaled sums of vectors.
+      - target_id: 058f340f-2bf8-4061-b559-a0aafaa4f5b1
+        target_slug: systems-of-linear-equations
+        edge_type: contextual
+        justification: Linear systems motivate the notation Ax equals b and column interpretation.
+    is_core: true
+    is_emerging: false
+    evidence_sources: [src_mit_1806, src_strang_ila_6e, src_axler_ladr_4e]
+
+  - id: 37da4afb-56d6-42c5-a309-7621bdbef1ea
+    slug: row-reduction-and-echelon-forms
+    display_name: Row Reduction and Echelon Forms
+    domain: [mathematics, linear_algebra]
+    aliases: [Gaussian elimination, RREF, Echelon form]
+    estimated_hours: 4.0
+    difficulty: beginner
+    competencies:
+      - Perform Gaussian elimination and reduced row echelon form calculations.
+      - Use pivots to determine solution structure.
+      - Identify free variables and pivot variables.
+    mastery_checks:
+      - Row reduce 20 matrices and classify pivot columns and free variables.
+      - Write a simple elimination routine and test it on three small systems.
+    dependencies:
+      - target_id: 058f340f-2bf8-4061-b559-a0aafaa4f5b1
+        target_slug: systems-of-linear-equations
+        edge_type: hard_prereq
+        justification: Row reduction is an algorithm for solving and classifying linear systems.
+      - target_id: 25a12545-e417-4fc1-854e-34da74e76ced
+        target_slug: matrix-notation-and-multiplication
+        edge_type: soft_prereq
+        justification: Matrix notation makes elimination compact and easier to audit.
+    is_core: true
+    is_emerging: false
+    evidence_sources: [src_mit_1806, src_strang_ila_6e, src_axler_ladr_4e, src_trefethen_bau_nla]
+
+  - id: 70a8cdbb-e096-47f1-84bc-94225b33ade6
+    slug: matrix-inverses-and-invertibility
+    display_name: Matrix Inverses and Invertibility
+    domain: [mathematics, linear_algebra]
+    aliases: [Invertible matrix, Nonsingular matrix, Matrix inverse]
+    estimated_hours: 3.0
+    difficulty: beginner
+    competencies:
+      - Determine when a square matrix is invertible.
+      - Compute small matrix inverses using elimination.
+      - Explain why explicit inverses are often avoided in numerical computation.
+    mastery_checks:
+      - Decide invertibility for 20 small matrices using pivots and reasoning.
+      - Demonstrate with code why solving Ax=b is preferable to forming A inverse explicitly.
+    dependencies:
+      - target_id: 37da4afb-56d6-42c5-a309-7621bdbef1ea
+        target_slug: row-reduction-and-echelon-forms
+        edge_type: hard_prereq
+        justification: Invertibility can be tested and computed through elimination and pivots.
+      - target_id: 25a12545-e417-4fc1-854e-34da74e76ced
+        target_slug: matrix-notation-and-multiplication
+        edge_type: hard_prereq
+        justification: The inverse is defined through matrix multiplication identities.
+    is_core: true
+    is_emerging: false
+    evidence_sources: [src_mit_1806, src_strang_ila_6e, src_axler_ladr_4e, src_trefethen_bau_nla]
+
+  - id: 7612cc3e-a44d-4ba6-8cf3-317fd21dbf7d
+    slug: vector-spaces-and-subspaces
+    display_name: Vector Spaces and Subspaces
+    domain: [mathematics, linear_algebra]
+    aliases: [Vector space, Subspace, Linear space]
+    estimated_hours: 4.0
+    difficulty: intermediate
+    competencies:
+      - Verify whether a set with operations satisfies vector space or subspace properties.
+      - Describe common subspaces such as column space, null space, row space, and span.
+      - Connect abstract vector spaces to concrete coordinate and function spaces.
+    mastery_checks:
+      - Prove or disprove subspace status for 15 candidate sets.
+      - Identify column, null, and row spaces for five row-reduced matrices.
+    dependencies:
+      - target_id: 5f3b43b1-39a8-4c01-af14-7a4f73cce69b
+        target_slug: linear-combinations-and-span
+        edge_type: hard_prereq
+        justification: Subspaces are closed under the linear combinations introduced by span.
+      - target_id: 37da4afb-56d6-42c5-a309-7621bdbef1ea
+        target_slug: row-reduction-and-echelon-forms
+        edge_type: soft_prereq
+        justification: Row reduction gives concrete access to important matrix subspaces.
+    is_core: true
+    is_emerging: false
+    evidence_sources: [src_mit_1806, src_strang_ila_6e, src_axler_ladr_4e]
+
+  - id: 038e05bd-51f6-48d3-92e8-970f449348c9
+    slug: linear-independence-and-bases
+    display_name: Linear Independence and Bases
+    domain: [mathematics, linear_algebra]
+    aliases: [Linear independence, Basis, Basis vectors]
+    estimated_hours: 4.0
+    difficulty: intermediate
+    competencies:
+      - Determine whether vectors are linearly independent.
+      - Construct and verify bases for finite-dimensional spaces and subspaces.
+      - Explain basis coordinates as compressed representations.
+    mastery_checks:
+      - Solve 20 independence and basis construction problems.
+      - Prove that a proposed set is or is not a basis for a subspace.
+    dependencies:
+      - target_id: 7612cc3e-a44d-4ba6-8cf3-317fd21dbf7d
+        target_slug: vector-spaces-and-subspaces
+        edge_type: hard_prereq
+        justification: Bases are minimal spanning independent sets inside vector spaces.
+      - target_id: 37da4afb-56d6-42c5-a309-7621bdbef1ea
+        target_slug: row-reduction-and-echelon-forms
+        edge_type: hard_prereq
+        justification: Pivots and free variables are practical tools for testing independence.
+    is_core: true
+    is_emerging: false
+    evidence_sources: [src_mit_1806, src_strang_ila_6e, src_axler_ladr_4e]
+
+  - id: e9df796c-b1e2-4d0e-b4bb-1636ce81d682
+    slug: dimension-and-rank
+    display_name: Dimension and Rank
+    domain: [mathematics, linear_algebra]
+    aliases: [Dimension, Rank, Rank-nullity]
+    estimated_hours: 4.0
+    difficulty: intermediate
+    competencies:
+      - Compute the dimension of spans, subspaces, column spaces, and null spaces.
+      - Compute matrix rank using pivots and independent columns.
+      - Apply rank-nullity reasoning to solution spaces.
+    mastery_checks:
+      - Compute rank, nullity, and dimensions for 20 matrices or subspaces.
+      - Explain rank as information content in regression and factor models.
+    dependencies:
+      - target_id: 038e05bd-51f6-48d3-92e8-970f449348c9
+        target_slug: linear-independence-and-bases
+        edge_type: hard_prereq
+        justification: Dimension is the size of a basis and rank is a dimension of an image space.
+      - target_id: 37da4afb-56d6-42c5-a309-7621bdbef1ea
+        target_slug: row-reduction-and-echelon-forms
+        edge_type: hard_prereq
+        justification: Pivot structure provides a computational route to rank and nullity.
+    is_core: true
+    is_emerging: false
+    evidence_sources: [src_mit_1806, src_strang_ila_6e, src_axler_ladr_4e, src_trefethen_bau_nla]
+
+  - id: e708e9ae-d7ce-4866-8cd9-782bf8c5e80b
+    slug: linear-transformations
+    display_name: Linear Transformations
+    domain: [mathematics, linear_algebra]
+    aliases: [Linear maps, Linear operators, Matrix transformations]
+    estimated_hours: 4.0
+    difficulty: intermediate
+    competencies:
+      - Verify whether a function between vector spaces is linear.
+      - Represent finite-dimensional linear transformations with matrices after choosing bases.
+      - Interpret kernel and image in terms of null space and column space.
+    mastery_checks:
+      - Classify 15 transformations as linear or nonlinear with justification.
+      - Build matrix representations for five transformations under specified bases.
+    dependencies:
+      - target_id: 25a12545-e417-4fc1-854e-34da74e76ced
+        target_slug: matrix-notation-and-multiplication
+        edge_type: hard_prereq
+        justification: Matrix multiplication is the coordinate representation of linear maps.
+      - target_id: 038e05bd-51f6-48d3-92e8-970f449348c9
+        target_slug: linear-independence-and-bases
+        edge_type: hard_prereq
+        justification: Bases are needed to represent abstract linear maps as matrices.
+      - target_id: e9df796c-b1e2-4d0e-b4bb-1636ce81d682
+        target_slug: dimension-and-rank
+        edge_type: soft_prereq
+        justification: Rank and dimension clarify image, kernel, and rank-nullity behavior.
+    is_core: true
+    is_emerging: false
+    evidence_sources: [src_mit_1806, src_strang_ila_6e, src_axler_ladr_4e]
+
+  - id: a3f1b0e0-32b0-47f5-90b3-a1e505afdfa2
+    slug: determinants-and-orientation
+    display_name: Determinants and Orientation
+    domain: [mathematics, linear_algebra]
+    aliases: [Determinants, Determinant, Volume scaling]
+    estimated_hours: 3.0
+    difficulty: intermediate
+    competencies:
+      - Compute determinants for small matrices using valid methods.
+      - Interpret determinants as signed volume scaling and invertibility tests.
+      - Use determinant properties without over-relying on determinant formulas.
+    mastery_checks:
+      - Solve 20 determinant computation and property problems.
+      - Explain why determinant zero means a linear map collapses dimension.
+    dependencies:
+      - target_id: 70a8cdbb-e096-47f1-84bc-94225b33ade6
+        target_slug: matrix-inverses-and-invertibility
+        edge_type: hard_prereq
+        justification: Determinants encode invertibility and volume behavior of square matrices.
+      - target_id: e708e9ae-d7ce-4866-8cd9-782bf8c5e80b
+        target_slug: linear-transformations
+        edge_type: contextual
+        justification: Linear transformations provide the geometric meaning of determinant scaling.
+    is_core: true
+    is_emerging: false
+    evidence_sources: [src_mit_1806, src_strang_ila_6e, src_axler_ladr_4e]
+
+  - id: ad969f92-d8b7-4120-9d18-b36752d80f97
+    slug: eigenvalues-and-eigenvectors
+    display_name: Eigenvalues and Eigenvectors
+    domain: [mathematics, linear_algebra]
+    aliases: [Eigenvectors, Eigenvalues, Eigen decomposition]
+    estimated_hours: 5.0
+    difficulty: intermediate
+    competencies:
+      - Compute eigenvalues and eigenvectors for small matrices.
+      - Interpret eigenvectors as directions preserved by a linear transformation.
+      - Explain why eigenstructure matters for PCA, Markov chains, covariance matrices, and risk models.
+    mastery_checks:
+      - Solve 15 eigenvalue/eigenvector problems by hand and verify with code.
+      - Explain the role of eigenvectors in PCA using a two-dimensional covariance example.
+    dependencies:
+      - target_id: e708e9ae-d7ce-4866-8cd9-782bf8c5e80b
+        target_slug: linear-transformations
+        edge_type: hard_prereq
+        justification: Eigenvectors are vectors whose directions are preserved by linear maps.
+      - target_id: a3f1b0e0-32b0-47f5-90b3-a1e505afdfa2
+        target_slug: determinants-and-orientation
+        edge_type: hard_prereq
+        justification: Characteristic equations use determinants to find eigenvalues in standard treatments.
+    is_core: true
+    is_emerging: false
+    evidence_sources: [src_mit_1806, src_strang_ila_6e, src_axler_ladr_4e, src_trefethen_bau_nla]

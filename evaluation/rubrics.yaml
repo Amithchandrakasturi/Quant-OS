@@ -1,0 +1,33 @@
+rubrics:
+  structural:
+    description: Deterministic checks that must pass before any LLM judgment.
+    checks:
+      - all_json_or_yaml_parses
+      - pydantic_validation_passes
+      - concept_ids_are_unique
+      - slugs_are_unique
+      - aliases_are_unique_ignoring_case
+      - dependencies_reference_existing_concepts
+      - dependency_graph_has_no_cycles
+      - core_concepts_have_at_least_three_evidence_sources
+
+  curriculum_property_evaluation:
+    description: Property-based scoring for compiled modules. Avoid hardcoding one expected book or course.
+    properties:
+      prerequisite_satisfaction: 20
+      resource_verifiability: 20
+      workload_feasibility: 15
+      duplicate_resource_penalty: 10
+      concrete_deliverables: 15
+      difficulty_progression: 10
+      curriculum_coherence: 10
+
+  phase_1_acceptance:
+    description: Minimum acceptance gate for the first generated module.
+    required:
+      static_validation: pass
+      broken_urls: 0
+      missing_dependencies: 0
+      schema_validity: 100_percent
+      human_approval: required
+    target_score: 85

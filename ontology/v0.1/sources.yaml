@@ -1,0 +1,32 @@
+sources:
+  - id: src_mit_1806
+    title: MIT OpenCourseWare 18.06 Linear Algebra
+    source_type: university_course
+    author_or_org: Massachusetts Institute of Technology
+    url: https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
+    last_verified: 2026-07-09
+    notes: Covers systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.
+
+  - id: src_strang_ila_6e
+    title: Introduction to Linear Algebra, Sixth Edition
+    source_type: textbook
+    author_or_org: Gilbert Strang / Wellesley-Cambridge Press
+    url: https://math.mit.edu/~gs/linearalgebra/
+    last_verified: 2026-07-09
+    notes: Applied linear algebra reference aligned with MIT 18.06.
+
+  - id: src_axler_ladr_4e
+    title: Linear Algebra Done Right, Fourth Edition
+    source_type: textbook
+    author_or_org: Sheldon Axler / Springer
+    url: https://link.springer.com/book/10.1007/978-3-031-41026-0
+    last_verified: 2026-07-09
+    notes: Open-access proof-oriented treatment of finite-dimensional linear algebra.
+
+  - id: src_trefethen_bau_nla
+    title: Numerical Linear Algebra
+    source_type: textbook
+    author_or_org: Lloyd N. Trefethen and David Bau III / SIAM
+    url: https://epubs.siam.org/doi/book/10.1137/1.9780898719574
+    last_verified: 2026-07-09
+    notes: Canonical numerical linear algebra reference for matrix algorithms and stability.
