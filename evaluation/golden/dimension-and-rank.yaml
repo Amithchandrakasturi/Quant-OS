@@ -1,0 +1,18 @@
+slug: dimension-and-rank
+description: >
+  Regression case for the dimension-and-rank concept. This node leans on
+  Trefethen & Bau's numerical treatment since the competency mentions
+  regression and factor models as primary applications. The Property-based
+  gate ensures the compiler keeps at least one resource with that
+  theoretical depth without forcing Trefethen by name.
+min_total_score: 85
+required_property_scores:
+  prerequisite_satisfaction: 20
+  resource_verifiability: 18
+  workload_feasibility: 12
+  duplicate_resource_penalty: 10
+  concrete_deliverables: 12
+  difficulty_progression: 10
+  curriculum_coherence: 8
+required_static_checks: true
+required_url_liveness: true

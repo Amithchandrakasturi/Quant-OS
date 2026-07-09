@@ -1,0 +1,24 @@
+slug: eigenvalues-and-eigenvectors
+description: >
+  Property-based regression case for the eigenvalues concept. Does NOT
+  hardcode an expected book (Strang, Axler, Trefethen-Bau all qualify as
+  long as they are seeded and live). Verifies the STRUCTURAL and
+  pedagogical properties the design discussion insisted on:
+  - prerequisites all satisfied
+  - every cited URL is live (or in seeds)
+  - workload inside concept budget
+  - no duplicate resources
+  - every deliverable starts with an action verb
+  - difficulty matches the concept difficulty
+  - eval total score stays high enough to pass the Constitution gate.
+min_total_score: 90
+required_property_scores:
+  prerequisite_satisfaction: 20
+  resource_verifiability: 18
+  workload_feasibility: 12
+  duplicate_resource_penalty: 10
+  concrete_deliverables: 15
+  difficulty_progression: 10
+  curriculum_coherence: 8
+required_static_checks: true
+required_url_liveness: true

@@ -1,0 +1,18 @@
+slug: linear-transformations
+description: >
+  Regression case for linear-transformations concept. The compiler should
+  select resources teaching the matrix-as-map interpretation (Strang's
+  primary treatment) without forcing Strang; Axler would legitimately
+  fail here because his treatment is operator-heavy rather than
+  coordinate-heavy. Properties-only, no oracle.
+min_total_score: 90
+required_property_scores:
+  prerequisite_satisfaction: 20
+  resource_verifiability: 18
+  workload_feasibility: 12
+  duplicate_resource_penalty: 10
+  concrete_deliverables: 15
+  difficulty_progression: 10
+  curriculum_coherence: 8
+required_static_checks: true
+required_url_liveness: true

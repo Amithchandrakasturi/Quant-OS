@@ -7,13 +7,52 @@ hosted model without changing any calling code.
 Only one public function: `chat_json`. It always returns a parsed dict and
 guarantees the result is valid JSON, retrying with the parse error fed back
 to the model up to `max_retries` times. No abstractions, no frameworks.
+
+Every call is logged to out/runs/<run_id>.jsonl so compile runs are replayable:
+provider, model, prompt-hash, latency, attempt, success, and parser-error
+string are written one record per HTTP round-trip. This satisfies the
+"reproducibility" mandate recorded in docs/CHANGELOG.md.
 """
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
+import time
 from dataclasses import dataclass
+from datetime import datetime
+from pathlib import Path
+from threading import Lock
+from uuid import uuid4
+
+
+_RUN_LOG_DIR = Path("out/runs")
+_RUN_ID = f"{datetime.now():%Y%m%dT%H%M%S}-{uuid4().hex[:8]}"
+_LOG_LOCK = Lock()
+
+
+def _log_call(record: dict) -> None:
+    """Append one JSONL record to out/runs/<run_id>.jsonl. Best-effort."""
+    try:
+        _RUN_LOG_DIR.mkdir(parents=True, exist_ok=True)
+        path = _RUN_LOG_DIR / f"{_RUN_ID}.jsonl"
+        with _LOG_LOCK:
+            with path.open("a", encoding="utf-8") as h:
+                h.write(json.dumps(record, ensure_ascii=False) + "\n")
+    except Exception:
+        # Logging must never break a compile run.
+        pass
+
+
+def _hash_prompt(system: str, user: str) -> str:
+    return hashlib.sha256(f"{system}\n\n{user}".encode("utf-8")).hexdigest()[:16]
+
+
+def current_run_id() -> str:
+    """Exposes the active run id so callers (compiler, scripts) can cite it
+    in provenance sidecars and CI artefact names."""
+    return _RUN_ID
 
 
 @dataclass(frozen=True)
@@ -163,6 +202,26 @@ def chat_json(system: str, user: str, schema_hint: str) -> dict:
     cfg = LLMConfig.from_env()
     post = _PROVIDER_DISPATCH[cfg.provider]
     enriched_user = _user_with_schema(user, schema_hint)
+    prompt_hash = _hash_prompt(system, enriched_user)
+    started_overall = time.perf_counter()
+
+    def _log(attempt: int, kind: str, latency_ms: float | None, *,
+             raw: str = "", error: str = "", success: bool = False) -> None:
+        _log_call({
+            "run_id": _RUN_ID,
+            "ts": datetime.now().isoformat(timespec="seconds"),
+            "provider": cfg.provider,
+            "model": cfg.model,
+            "prompt_hash": prompt_hash,
+            "attempt": attempt,
+            "kind": kind,
+            "latency_ms": int(latency_ms) if latency_ms is not None else None,
+            "success": success,
+            "raw_chars": len(raw),
+            "error": error,
+            "schema_hint_len": len(schema_hint),
+            "overall_ms_so_far": int((time.perf_counter() - started_overall) * 1000.0),
+        })
 
     raw = ""
     last_error = "no attempt made"
@@ -175,13 +234,21 @@ def chat_json(system: str, user: str, schema_hint: str) -> dict:
                 + f"\n\nPREVIOUS ATTEMPT FAILED:\n{last_error}\n\n"
                 "Try again. Emit only valid JSON."
             )
+        t0 = time.perf_counter()
         try:
             raw = post(cfg, system, current_user)
-            return json.loads(raw)
+            latency_ms = (time.perf_counter() - t0) * 1000.0
+            parsed = json.loads(raw)
+            _log(attempt, "parse_ok", latency_ms, raw=raw, success=True)
+            return parsed
         except (json.JSONDecodeError, KeyError, IndexError, TypeError) as exc:
+            latency_ms = (time.perf_counter() - t0) * 1000.0
             last_error = f"{type(exc).__name__}: {exc}"
+            _log(attempt, "parse_fail", latency_ms, raw=raw, error=last_error)
             continue
         except Exception as exc:
+            latency_ms = (time.perf_counter() - t0) * 1000.0
+            _log(attempt, "http_fail", latency_ms, raw=raw, error=str(exc))
             raise RuntimeError(
                 f"LLM provider {cfg.provider} ({cfg.model}) request failed: {exc}"
             ) from exc
