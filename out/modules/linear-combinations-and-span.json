@@ -1,0 +1,65 @@
+{
+  "id": "44f300ed-615b-41ed-a7fc-818d28745f64",
+  "title": "Linear Combinations and Span (offline seed module)",
+  "target_concept_ids": [
+    "5f3b43b1-39a8-4c01-af14-7a4f73cce69b"
+  ],
+  "prerequisite_concept_ids": [
+    "1e6e9888-b149-40ea-8bb0-17dcdafc7e84"
+  ],
+  "primary_resource_ids": [
+    "a66976e8-117d-4eb6-a856-ddf1c147601b",
+    "9ed31ebc-5aec-49c1-b8b5-6bfce81f023d"
+  ],
+  "estimated_hours": 3.0,
+  "difficulty": "beginner",
+  "learning_objectives": [
+    "Express vectors as linear combinations of other vectors when possible.",
+    "Determine whether a set of vectors spans a target vector or space.",
+    "Explain span as the set of all reachable linear combinations."
+  ],
+  "deliverables": [
+    "Implement in Python the core algorithm of Linear Combinations and Span.",
+    "Solve 10 problems drawn from the primary resource for Linear Combinations and Span.",
+    "Explain in 200 words how Linear Combinations and Span applies in quantitative finance."
+  ],
+  "assessment": [
+    "Solve 15 span membership problems using equations or row reduction.",
+    "Explain why span is central to least squares, factor models, and basis construction."
+  ],
+  "compiler_notes": "OFFLINE SEED MODULE. Produced without an LLM call via ghost_module_for_offline. Replaced by compile_module() when a live LLM provider is configured.",
+  "_resolved_resources": [
+    {
+      "id": "a66976e8-117d-4eb6-a856-ddf1c147601b",
+      "title": "MIT OCW 18.06 Linear Algebra (Gilbert Strang)",
+      "resource_type": "course",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "difficulty": "beginner",
+      "covers_concepts": [
+        "5f3b43b1-39a8-4c01-af14-7a4f73cce69b"
+      ],
+      "estimated_hours": 1.5,
+      "unique_learning_value": "Seed covering Linear Combinations and Span via course; Canonical free video course + recitation notes. Covers the entire elementary linear algebra curriculum including eigenvalues.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for linear-combinations-and-span.",
+      "why_not_alternatives": "Rejected rival book (Introduction to Linear Algebra, 6e (Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    },
+    {
+      "id": "9ed31ebc-5aec-49c1-b8b5-6bfce81f023d",
+      "title": "Introduction to Linear Algebra, 6e (Strang)",
+      "resource_type": "book",
+      "url": "https://math.mit.edu/~gs/linearalgebra/",
+      "difficulty": "beginner",
+      "covers_concepts": [
+        "5f3b43b1-39a8-4c01-af14-7a4f73cce69b"
+      ],
+      "estimated_hours": 1.5,
+      "unique_learning_value": "Seed covering Linear Combinations and Span via book; Author's page for the textbook aligned with MIT 18.06. Contains problem solutions, errata, and supplementary notes.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for linear-combinations-and-span.",
+      "why_not_alternatives": "Rejected rival course (MIT OCW 18.06 Linear Algebra (Gilbert Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    }
+  ]
+}

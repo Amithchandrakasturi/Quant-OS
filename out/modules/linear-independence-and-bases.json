@@ -1,0 +1,66 @@
+{
+  "id": "244c148e-6341-459b-bccb-536141969de8",
+  "title": "Linear Independence and Bases (offline seed module)",
+  "target_concept_ids": [
+    "038e05bd-51f6-48d3-92e8-970f449348c9"
+  ],
+  "prerequisite_concept_ids": [
+    "7612cc3e-a44d-4ba6-8cf3-317fd21dbf7d",
+    "37da4afb-56d6-42c5-a309-7621bdbef1ea"
+  ],
+  "primary_resource_ids": [
+    "cd58a57f-7e9e-4008-b8cd-5c903cfab339",
+    "812df7f2-b7a8-4bea-8697-8150d181d30b"
+  ],
+  "estimated_hours": 4.0,
+  "difficulty": "intermediate",
+  "learning_objectives": [
+    "Determine whether vectors are linearly independent.",
+    "Construct and verify bases for finite-dimensional spaces and subspaces.",
+    "Explain basis coordinates as compressed representations."
+  ],
+  "deliverables": [
+    "Implement in Python the core algorithm of Linear Independence and Bases.",
+    "Solve 10 problems drawn from the primary resource for Linear Independence and Bases.",
+    "Explain in 200 words how Linear Independence and Bases applies in quantitative finance."
+  ],
+  "assessment": [
+    "Solve 20 independence and basis construction problems.",
+    "Prove that a proposed set is or is not a basis for a subspace."
+  ],
+  "compiler_notes": "OFFLINE SEED MODULE. Produced without an LLM call via ghost_module_for_offline. Replaced by compile_module() when a live LLM provider is configured.",
+  "_resolved_resources": [
+    {
+      "id": "cd58a57f-7e9e-4008-b8cd-5c903cfab339",
+      "title": "MIT OCW 18.06 Linear Algebra (Gilbert Strang)",
+      "resource_type": "course",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "difficulty": "intermediate",
+      "covers_concepts": [
+        "038e05bd-51f6-48d3-92e8-970f449348c9"
+      ],
+      "estimated_hours": 2.0,
+      "unique_learning_value": "Seed covering Linear Independence and Bases via course; Canonical free video course + recitation notes. Covers the entire elementary linear algebra curriculum including eigenvalues.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for linear-independence-and-bases.",
+      "why_not_alternatives": "Rejected rival book (Introduction to Linear Algebra, 6e (Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    },
+    {
+      "id": "812df7f2-b7a8-4bea-8697-8150d181d30b",
+      "title": "Introduction to Linear Algebra, 6e (Strang)",
+      "resource_type": "book",
+      "url": "https://math.mit.edu/~gs/linearalgebra/",
+      "difficulty": "intermediate",
+      "covers_concepts": [
+        "038e05bd-51f6-48d3-92e8-970f449348c9"
+      ],
+      "estimated_hours": 2.0,
+      "unique_learning_value": "Seed covering Linear Independence and Bases via book; Author's page for the textbook aligned with MIT 18.06. Contains problem solutions, errata, and supplementary notes.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for linear-independence-and-bases.",
+      "why_not_alternatives": "Rejected rival course (MIT OCW 18.06 Linear Algebra (Gilbert Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    }
+  ]
+}

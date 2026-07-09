@@ -1,0 +1,67 @@
+{
+  "id": "0c52e3b8-b59d-434d-a2e1-135acca95c69",
+  "title": "Linear Transformations (offline seed module)",
+  "target_concept_ids": [
+    "e708e9ae-d7ce-4866-8cd9-782bf8c5e80b"
+  ],
+  "prerequisite_concept_ids": [
+    "25a12545-e417-4fc1-854e-34da74e76ced",
+    "038e05bd-51f6-48d3-92e8-970f449348c9",
+    "e9df796c-b1e2-4d0e-b4bb-1636ce81d682"
+  ],
+  "primary_resource_ids": [
+    "ecccff40-09c3-47b6-825f-14f85c12e78d",
+    "818b19a1-cd34-48ef-8e28-8c47b7b55eb2"
+  ],
+  "estimated_hours": 4.0,
+  "difficulty": "intermediate",
+  "learning_objectives": [
+    "Verify whether a function between vector spaces is linear.",
+    "Represent finite-dimensional linear transformations with matrices after choosing bases.",
+    "Interpret kernel and image in terms of null space and column space."
+  ],
+  "deliverables": [
+    "Implement in Python the core algorithm of Linear Transformations.",
+    "Solve 10 problems drawn from the primary resource for Linear Transformations.",
+    "Explain in 200 words how Linear Transformations applies in quantitative finance."
+  ],
+  "assessment": [
+    "Classify 15 transformations as linear or nonlinear with justification.",
+    "Build matrix representations for five transformations under specified bases."
+  ],
+  "compiler_notes": "OFFLINE SEED MODULE. Produced without an LLM call via ghost_module_for_offline. Replaced by compile_module() when a live LLM provider is configured.",
+  "_resolved_resources": [
+    {
+      "id": "ecccff40-09c3-47b6-825f-14f85c12e78d",
+      "title": "MIT OCW 18.06 Linear Algebra (Gilbert Strang)",
+      "resource_type": "course",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "difficulty": "intermediate",
+      "covers_concepts": [
+        "e708e9ae-d7ce-4866-8cd9-782bf8c5e80b"
+      ],
+      "estimated_hours": 2.0,
+      "unique_learning_value": "Seed covering Linear Transformations via course; Canonical free video course + recitation notes. Covers the entire elementary linear algebra curriculum including eigenvalues.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for linear-transformations.",
+      "why_not_alternatives": "Rejected rival book (Introduction to Linear Algebra, 6e (Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    },
+    {
+      "id": "818b19a1-cd34-48ef-8e28-8c47b7b55eb2",
+      "title": "Introduction to Linear Algebra, 6e (Strang)",
+      "resource_type": "book",
+      "url": "https://math.mit.edu/~gs/linearalgebra/",
+      "difficulty": "intermediate",
+      "covers_concepts": [
+        "e708e9ae-d7ce-4866-8cd9-782bf8c5e80b"
+      ],
+      "estimated_hours": 2.0,
+      "unique_learning_value": "Seed covering Linear Transformations via book; Author's page for the textbook aligned with MIT 18.06. Contains problem solutions, errata, and supplementary notes.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for linear-transformations.",
+      "why_not_alternatives": "Rejected rival course (MIT OCW 18.06 Linear Algebra (Gilbert Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "80cd3f7b-690d-4429-892b-c9c8c52bbe02",
+  "title": "Systems of Linear Equations (offline seed module)",
+  "target_concept_ids": [
+    "058f340f-2bf8-4061-b559-a0aafaa4f5b1"
+  ],
+  "prerequisite_concept_ids": [
+    "5f3b43b1-39a8-4c01-af14-7a4f73cce69b"
+  ],
+  "primary_resource_ids": [
+    "5b8e6c87-e607-4d9a-922e-a7f6d60f6e59",
+    "3d27da12-65a2-4c5f-8c96-8ff197676d53"
+  ],
+  "estimated_hours": 3.0,
+  "difficulty": "beginner",
+  "learning_objectives": [
+    "Translate a system of equations into matrix and vector notation.",
+    "Identify consistent, inconsistent, underdetermined, and overdetermined systems.",
+    "Connect solution sets to intersections of lines, planes, and hyperplanes."
+  ],
+  "deliverables": [
+    "Implement in Python the core algorithm of Systems of Linear Equations.",
+    "Solve 10 problems drawn from the primary resource for Systems of Linear Equations.",
+    "Explain in 200 words how Systems of Linear Equations applies in quantitative finance."
+  ],
+  "assessment": [
+    "Classify 20 small systems by solution structure.",
+    "Explain how linear systems appear in regression, portfolio constraints, and calibration."
+  ],
+  "compiler_notes": "OFFLINE SEED MODULE. Produced without an LLM call via ghost_module_for_offline. Replaced by compile_module() when a live LLM provider is configured.",
+  "_resolved_resources": [
+    {
+      "id": "5b8e6c87-e607-4d9a-922e-a7f6d60f6e59",
+      "title": "MIT OCW 18.06 Linear Algebra (Gilbert Strang)",
+      "resource_type": "course",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "difficulty": "beginner",
+      "covers_concepts": [
+        "058f340f-2bf8-4061-b559-a0aafaa4f5b1"
+      ],
+      "estimated_hours": 1.5,
+      "unique_learning_value": "Seed covering Systems of Linear Equations via course; Canonical free video course + recitation notes. Covers the entire elementary linear algebra curriculum including eigenvalues.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for systems-of-linear-equations.",
+      "why_not_alternatives": "Rejected rival book (Introduction to Linear Algebra, 6e (Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    },
+    {
+      "id": "3d27da12-65a2-4c5f-8c96-8ff197676d53",
+      "title": "Introduction to Linear Algebra, 6e (Strang)",
+      "resource_type": "book",
+      "url": "https://math.mit.edu/~gs/linearalgebra/",
+      "difficulty": "beginner",
+      "covers_concepts": [
+        "058f340f-2bf8-4061-b559-a0aafaa4f5b1"
+      ],
+      "estimated_hours": 1.5,
+      "unique_learning_value": "Seed covering Systems of Linear Equations via book; Author's page for the textbook aligned with MIT 18.06. Contains problem solutions, errata, and supplementary notes.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for systems-of-linear-equations.",
+      "why_not_alternatives": "Rejected rival course (MIT OCW 18.06 Linear Algebra (Gilbert Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    }
+  ]
+}

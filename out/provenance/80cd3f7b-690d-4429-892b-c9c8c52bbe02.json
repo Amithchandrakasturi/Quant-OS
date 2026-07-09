@@ -1,0 +1,43 @@
+{
+  "module_id": "80cd3f7b-690d-4429-892b-c9c8c52bbe02",
+  "concept_slug": "systems-of-linear-equations",
+  "concept_id": "058f340f-2bf8-4061-b559-a0aafaa4f5b1",
+  "generated_at": "2026-07-09T18:43:40",
+  "llm_provider": "offline-ghost",
+  "llm_model": null,
+  "reevaluations": [],
+  "eval_score": 100.0,
+  "eval_static_checks_passed": true,
+  "edges": [
+    {
+      "derived_from_type": "evidence_source",
+      "derived_from_id": "src_mit_1806",
+      "relation": "evidence"
+    },
+    {
+      "derived_from_type": "evidence_source",
+      "derived_from_id": "src_strang_ila_6e",
+      "relation": "evidence"
+    },
+    {
+      "derived_from_type": "evidence_source",
+      "derived_from_id": "src_axler_ladr_4e",
+      "relation": "evidence"
+    },
+    {
+      "derived_from_type": "candidate",
+      "derived_from_id": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "relation": "live_candidate"
+    },
+    {
+      "derived_from_type": "candidate",
+      "derived_from_id": "https://math.mit.edu/~gs/linearalgebra/",
+      "relation": "live_candidate"
+    },
+    {
+      "derived_from_type": "eval",
+      "derived_from_id": "score=100.0;static=True",
+      "relation": "eval_verdict"
+    }
+  ]
+}

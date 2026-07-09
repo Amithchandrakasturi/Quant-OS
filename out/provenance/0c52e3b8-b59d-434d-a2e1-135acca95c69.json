@@ -1,0 +1,43 @@
+{
+  "module_id": "0c52e3b8-b59d-434d-a2e1-135acca95c69",
+  "concept_slug": "linear-transformations",
+  "concept_id": "e708e9ae-d7ce-4866-8cd9-782bf8c5e80b",
+  "generated_at": "2026-07-09T18:43:40",
+  "llm_provider": "offline-ghost",
+  "llm_model": null,
+  "reevaluations": [],
+  "eval_score": 100.0,
+  "eval_static_checks_passed": true,
+  "edges": [
+    {
+      "derived_from_type": "evidence_source",
+      "derived_from_id": "src_mit_1806",
+      "relation": "evidence"
+    },
+    {
+      "derived_from_type": "evidence_source",
+      "derived_from_id": "src_strang_ila_6e",
+      "relation": "evidence"
+    },
+    {
+      "derived_from_type": "evidence_source",
+      "derived_from_id": "src_axler_ladr_4e",
+      "relation": "evidence"
+    },
+    {
+      "derived_from_type": "candidate",
+      "derived_from_id": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "relation": "live_candidate"
+    },
+    {
+      "derived_from_type": "candidate",
+      "derived_from_id": "https://math.mit.edu/~gs/linearalgebra/",
+      "relation": "live_candidate"
+    },
+    {
+      "derived_from_type": "eval",
+      "derived_from_id": "score=100.0;static=True",
+      "relation": "eval_verdict"
+    }
+  ]
+}

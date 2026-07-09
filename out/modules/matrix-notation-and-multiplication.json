@@ -1,0 +1,65 @@
+{
+  "id": "48f2ead9-1322-4648-bf68-808880f3638b",
+  "title": "Matrix Notation and Multiplication (offline seed module)",
+  "target_concept_ids": [
+    "25a12545-e417-4fc1-854e-34da74e76ced"
+  ],
+  "prerequisite_concept_ids": [
+    "1e6e9888-b149-40ea-8bb0-17dcdafc7e84"
+  ],
+  "primary_resource_ids": [
+    "5b4a48db-ba16-4e5d-855f-2f54f9067881",
+    "04d0ed1e-a92e-49a2-9c4f-3fc213e7e07e"
+  ],
+  "estimated_hours": 3.0,
+  "difficulty": "beginner",
+  "learning_objectives": [
+    "Represent linear systems as matrix-vector equations.",
+    "Compute matrix-vector and matrix-matrix products by hand.",
+    "Interpret matrix multiplication as composition of linear actions."
+  ],
+  "deliverables": [
+    "Implement in Python the core algorithm of Matrix Notation and Multiplication.",
+    "Solve 10 problems drawn from the primary resource for Matrix Notation and Multiplication.",
+    "Explain in 200 words how Matrix Notation and Multiplication applies in quantitative finance."
+  ],
+  "assessment": [
+    "Compute 25 matrix-vector and matrix-matrix products with dimension checks.",
+    "Implement matrix-vector multiplication in Python without external libraries."
+  ],
+  "compiler_notes": "OFFLINE SEED MODULE. Produced without an LLM call via ghost_module_for_offline. Replaced by compile_module() when a live LLM provider is configured.",
+  "_resolved_resources": [
+    {
+      "id": "5b4a48db-ba16-4e5d-855f-2f54f9067881",
+      "title": "MIT OCW 18.06 Linear Algebra (Gilbert Strang)",
+      "resource_type": "course",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "difficulty": "beginner",
+      "covers_concepts": [
+        "25a12545-e417-4fc1-854e-34da74e76ced"
+      ],
+      "estimated_hours": 1.5,
+      "unique_learning_value": "Seed covering Matrix Notation and Multiplication via course; Canonical free video course + recitation notes. Covers the entire elementary linear algebra curriculum including eigenvalues.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for matrix-notation-and-multiplication.",
+      "why_not_alternatives": "Rejected rival book (Introduction to Linear Algebra, 6e (Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    },
+    {
+      "id": "04d0ed1e-a92e-49a2-9c4f-3fc213e7e07e",
+      "title": "Introduction to Linear Algebra, 6e (Strang)",
+      "resource_type": "book",
+      "url": "https://math.mit.edu/~gs/linearalgebra/",
+      "difficulty": "beginner",
+      "covers_concepts": [
+        "25a12545-e417-4fc1-854e-34da74e76ced"
+      ],
+      "estimated_hours": 1.5,
+      "unique_learning_value": "Seed covering Matrix Notation and Multiplication via book; Author's page for the textbook aligned with MIT 18.06. Contains problem solutions, errata, and supplementary notes.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for matrix-notation-and-multiplication.",
+      "why_not_alternatives": "Rejected rival course (MIT OCW 18.06 Linear Algebra (Gilbert Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    }
+  ]
+}

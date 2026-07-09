@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-07-09T18:43:40",
+  "ontology_dir": "ontology\\v0.1",
+  "llm_mode": "offline-ghost",
+  "retrieval_mode": "seeds",
+  "verify_urls": false,
+  "overall": {
+    "pass": 12,
+    "fail": 0,
+    "no_candidates": 0,
+    "errors": 0
+  },
+  "concepts": {
+    "vectors-and-vector-operations": {
+      "status": "pass",
+      "score": 100.0,
+      "live": 4,
+      "total": 4,
+      "provenance": "out\\provenance\\1c08f633-68d4-4bc6-99c0-64fe146056d0.json"
+    },
+    "linear-combinations-and-span": {
+      "status": "pass",
+      "score": 100.0,
+      "live": 3,
+      "total": 3,
+      "provenance": "out\\provenance\\44f300ed-615b-41ed-a7fc-818d28745f64.json"
+    },
+    "systems-of-linear-equations": {
+      "status": "pass",
+      "score": 100.0,
+      "live": 3,
+      "total": 3,
+      "provenance": "out\\provenance\\80cd3f7b-690d-4429-892b-c9c8c52bbe02.json"
+    },
+    "matrix-notation-and-multiplication": {
+      "status": "pass",
+      "score": 100.0,
+      "live": 5,
+      "total": 5,
+      "provenance": "out\\provenance\\48f2ead9-1322-4648-bf68-808880f3638b.json"
+    },
+    "row-reduction-and-echelon-forms": {
+      "status": "pass",
+      "score": 100.0,
+      "live": 5,
+      "total": 5,
+      "provenance": "out\\provenance\\3c03effc-859b-422b-82e1-3d32be43450c.json"
+    },
+    "matrix-inverses-and-invertibility": {
+      "status": "pass",
+      "score": 100.0,
+      "live": 4,
+      "total": 4,
+      "provenance": "out\\provenance\\7aa9b6a5-5971-4951-b9b0-90245368540b.json"
+    },
+    "vector-spaces-and-subspaces": {
+      "status": "pass",
+      "score": 100.0,
+      "live": 3,
+      "total": 3,
+      "provenance": "out\\provenance\\144ef0de-fe6f-4268-b168-d9fa79a831de.json"
+    },
+    "linear-independence-and-bases": {
+      "status": "pass",
+      "score": 100.0,
+      "live": 3,
+      "total": 3,
+      "provenance": "out\\provenance\\244c148e-6341-459b-bccb-536141969de8.json"
+    },
+    "dimension-and-rank": {
+      "status": "pass",
+      "score": 100.0,
+      "live": 4,
+      "total": 4,
+      "provenance": "out\\provenance\\e982a9c2-b96c-4f56-9cfa-b24f6e835e50.json"
+    },
+    "linear-transformations": {
+      "status": "pass",
+      "score": 100.0,
+      "live": 3,
+      "total": 3,
+      "provenance": "out\\provenance\\0c52e3b8-b59d-434d-a2e1-135acca95c69.json"
+    },
+    "determinants-and-orientation": {
+      "status": "pass",
+      "score": 100.0,
+      "live": 3,
+      "total": 3,
+      "provenance": "out\\provenance\\3e48421a-0f7c-4a10-919d-a003a62916e8.json"
+    },
+    "eigenvalues-and-eigenvectors": {
+      "status": "pass",
+      "score": 100.0,
+      "live": 7,
+      "total": 7,
+      "provenance": "out\\provenance\\00eb93c5-2e45-4944-9f38-5001cbbde5dc.json"
+    }
+  }
+}

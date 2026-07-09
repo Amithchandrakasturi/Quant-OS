@@ -1,0 +1,66 @@
+{
+  "id": "00eb93c5-2e45-4944-9f38-5001cbbde5dc",
+  "title": "Eigenvalues and Eigenvectors (offline seed module)",
+  "target_concept_ids": [
+    "ad969f92-d8b7-4120-9d18-b36752d80f97"
+  ],
+  "prerequisite_concept_ids": [
+    "e708e9ae-d7ce-4866-8cd9-782bf8c5e80b",
+    "a3f1b0e0-32b0-47f5-90b3-a1e505afdfa2"
+  ],
+  "primary_resource_ids": [
+    "be342a49-287a-429c-9218-ecd7138177a0",
+    "2715352c-baf8-433f-a2f5-8283cb5b52dc"
+  ],
+  "estimated_hours": 5.0,
+  "difficulty": "intermediate",
+  "learning_objectives": [
+    "Compute eigenvalues and eigenvectors for small matrices.",
+    "Interpret eigenvectors as directions preserved by a linear transformation.",
+    "Explain why eigenstructure matters for PCA, Markov chains, covariance matrices, and risk models."
+  ],
+  "deliverables": [
+    "Implement in Python the core algorithm of Eigenvalues and Eigenvectors.",
+    "Solve 10 problems drawn from the primary resource for Eigenvalues and Eigenvectors.",
+    "Explain in 200 words how Eigenvalues and Eigenvectors applies in quantitative finance."
+  ],
+  "assessment": [
+    "Solve 15 eigenvalue/eigenvector problems by hand and verify with code.",
+    "Explain the role of eigenvectors in PCA using a two-dimensional covariance example."
+  ],
+  "compiler_notes": "OFFLINE SEED MODULE. Produced without an LLM call via ghost_module_for_offline. Replaced by compile_module() when a live LLM provider is configured.",
+  "_resolved_resources": [
+    {
+      "id": "be342a49-287a-429c-9218-ecd7138177a0",
+      "title": "MIT OCW 18.06 Linear Algebra (Gilbert Strang)",
+      "resource_type": "course",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "difficulty": "intermediate",
+      "covers_concepts": [
+        "ad969f92-d8b7-4120-9d18-b36752d80f97"
+      ],
+      "estimated_hours": 2.5,
+      "unique_learning_value": "Seed covering Eigenvalues and Eigenvectors via course; Canonical free video course + recitation notes. Covers the entire elementary linear algebra curriculum including eigenvalues.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for eigenvalues-and-eigenvectors.",
+      "why_not_alternatives": "Rejected rival book (Introduction to Linear Algebra, 6e (Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    },
+    {
+      "id": "2715352c-baf8-433f-a2f5-8283cb5b52dc",
+      "title": "Introduction to Linear Algebra, 6e (Strang)",
+      "resource_type": "book",
+      "url": "https://math.mit.edu/~gs/linearalgebra/",
+      "difficulty": "intermediate",
+      "covers_concepts": [
+        "ad969f92-d8b7-4120-9d18-b36752d80f97"
+      ],
+      "estimated_hours": 2.5,
+      "unique_learning_value": "Seed covering Eigenvalues and Eigenvectors via book; Author's page for the textbook aligned with MIT 18.06. Contains problem solutions, errata, and supplementary notes.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for eigenvalues-and-eigenvectors.",
+      "why_not_alternatives": "Rejected rival course (MIT OCW 18.06 Linear Algebra (Gilbert Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    }
+  ]
+}

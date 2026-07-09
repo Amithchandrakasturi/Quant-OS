@@ -1,0 +1,63 @@
+{
+  "id": "1c08f633-68d4-4bc6-99c0-64fe146056d0",
+  "title": "Vectors and Vector Operations (offline seed module)",
+  "target_concept_ids": [
+    "1e6e9888-b149-40ea-8bb0-17dcdafc7e84"
+  ],
+  "prerequisite_concept_ids": [],
+  "primary_resource_ids": [
+    "732e9065-7955-4bc3-b08f-88202e4c9279",
+    "b85d0df4-402a-437f-933d-7954acd7f770"
+  ],
+  "estimated_hours": 2.0,
+  "difficulty": "beginner",
+  "learning_objectives": [
+    "Represent vectors in coordinate form and geometric form.",
+    "Compute vector addition, scalar multiplication, and linear scaling.",
+    "Interpret vectors as data records, displacements, and feature columns."
+  ],
+  "deliverables": [
+    "Implement in Python the core algorithm of Vectors and Vector Operations.",
+    "Solve 10 problems drawn from the primary resource for Vectors and Vector Operations.",
+    "Explain in 200 words how Vectors and Vector Operations applies in quantitative finance."
+  ],
+  "assessment": [
+    "Solve at least 20 vector arithmetic exercises without arithmetic or notation errors.",
+    "Write a short Python function that adds and scales vectors represented as lists."
+  ],
+  "compiler_notes": "OFFLINE SEED MODULE. Produced without an LLM call via ghost_module_for_offline. Replaced by compile_module() when a live LLM provider is configured.",
+  "_resolved_resources": [
+    {
+      "id": "732e9065-7955-4bc3-b08f-88202e4c9279",
+      "title": "MIT OCW 18.06 Linear Algebra (Gilbert Strang)",
+      "resource_type": "course",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "difficulty": "beginner",
+      "covers_concepts": [
+        "1e6e9888-b149-40ea-8bb0-17dcdafc7e84"
+      ],
+      "estimated_hours": 1.0,
+      "unique_learning_value": "Seed covering Vectors and Vector Operations via course; Canonical free video course + recitation notes. Covers the entire elementary linear algebra curriculum including eigenvalues.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for vectors-and-vector-operations.",
+      "why_not_alternatives": "Rejected rival book (Introduction to Linear Algebra, 6e (Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    },
+    {
+      "id": "b85d0df4-402a-437f-933d-7954acd7f770",
+      "title": "Introduction to Linear Algebra, 6e (Strang)",
+      "resource_type": "book",
+      "url": "https://math.mit.edu/~gs/linearalgebra/",
+      "difficulty": "beginner",
+      "covers_concepts": [
+        "1e6e9888-b149-40ea-8bb0-17dcdafc7e84"
+      ],
+      "estimated_hours": 1.0,
+      "unique_learning_value": "Seed covering Vectors and Vector Operations via book; Author's page for the textbook aligned with MIT 18.06. Contains problem solutions, errata, and supplementary notes.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for vectors-and-vector-operations.",
+      "why_not_alternatives": "Rejected rival course (MIT OCW 18.06 Linear Algebra (Gilbert Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    }
+  ]
+}

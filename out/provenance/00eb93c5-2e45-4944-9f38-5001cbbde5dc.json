@@ -1,0 +1,48 @@
+{
+  "module_id": "00eb93c5-2e45-4944-9f38-5001cbbde5dc",
+  "concept_slug": "eigenvalues-and-eigenvectors",
+  "concept_id": "ad969f92-d8b7-4120-9d18-b36752d80f97",
+  "generated_at": "2026-07-09T18:43:40",
+  "llm_provider": "offline-ghost",
+  "llm_model": null,
+  "reevaluations": [],
+  "eval_score": 100.0,
+  "eval_static_checks_passed": true,
+  "edges": [
+    {
+      "derived_from_type": "evidence_source",
+      "derived_from_id": "src_mit_1806",
+      "relation": "evidence"
+    },
+    {
+      "derived_from_type": "evidence_source",
+      "derived_from_id": "src_strang_ila_6e",
+      "relation": "evidence"
+    },
+    {
+      "derived_from_type": "evidence_source",
+      "derived_from_id": "src_axler_ladr_4e",
+      "relation": "evidence"
+    },
+    {
+      "derived_from_type": "evidence_source",
+      "derived_from_id": "src_trefethen_bau_nla",
+      "relation": "evidence"
+    },
+    {
+      "derived_from_type": "candidate",
+      "derived_from_id": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "relation": "live_candidate"
+    },
+    {
+      "derived_from_type": "candidate",
+      "derived_from_id": "https://math.mit.edu/~gs/linearalgebra/",
+      "relation": "live_candidate"
+    },
+    {
+      "derived_from_type": "eval",
+      "derived_from_id": "score=100.0;static=True",
+      "relation": "eval_verdict"
+    }
+  ]
+}

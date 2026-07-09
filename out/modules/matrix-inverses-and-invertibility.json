@@ -1,0 +1,66 @@
+{
+  "id": "7aa9b6a5-5971-4951-b9b0-90245368540b",
+  "title": "Matrix Inverses and Invertibility (offline seed module)",
+  "target_concept_ids": [
+    "70a8cdbb-e096-47f1-84bc-94225b33ade6"
+  ],
+  "prerequisite_concept_ids": [
+    "37da4afb-56d6-42c5-a309-7621bdbef1ea",
+    "25a12545-e417-4fc1-854e-34da74e76ced"
+  ],
+  "primary_resource_ids": [
+    "af515c30-faa0-41da-955f-45aa4f91885d",
+    "15fbaf73-20df-4ca3-bf2e-e43b7e08fc6f"
+  ],
+  "estimated_hours": 3.0,
+  "difficulty": "beginner",
+  "learning_objectives": [
+    "Determine when a square matrix is invertible.",
+    "Compute small matrix inverses using elimination.",
+    "Explain why explicit inverses are often avoided in numerical computation."
+  ],
+  "deliverables": [
+    "Implement in Python the core algorithm of Matrix Inverses and Invertibility.",
+    "Solve 10 problems drawn from the primary resource for Matrix Inverses and Invertibility.",
+    "Explain in 200 words how Matrix Inverses and Invertibility applies in quantitative finance."
+  ],
+  "assessment": [
+    "Decide invertibility for 20 small matrices using pivots and reasoning.",
+    "Demonstrate with code why solving Ax=b is preferable to forming A inverse explicitly."
+  ],
+  "compiler_notes": "OFFLINE SEED MODULE. Produced without an LLM call via ghost_module_for_offline. Replaced by compile_module() when a live LLM provider is configured.",
+  "_resolved_resources": [
+    {
+      "id": "af515c30-faa0-41da-955f-45aa4f91885d",
+      "title": "MIT OCW 18.06 Linear Algebra (Gilbert Strang)",
+      "resource_type": "course",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "difficulty": "beginner",
+      "covers_concepts": [
+        "70a8cdbb-e096-47f1-84bc-94225b33ade6"
+      ],
+      "estimated_hours": 1.5,
+      "unique_learning_value": "Seed covering Matrix Inverses and Invertibility via course; Canonical free video course + recitation notes. Covers the entire elementary linear algebra curriculum including eigenvalues.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for matrix-inverses-and-invertibility.",
+      "why_not_alternatives": "Rejected rival book (Introduction to Linear Algebra, 6e (Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    },
+    {
+      "id": "15fbaf73-20df-4ca3-bf2e-e43b7e08fc6f",
+      "title": "Introduction to Linear Algebra, 6e (Strang)",
+      "resource_type": "book",
+      "url": "https://math.mit.edu/~gs/linearalgebra/",
+      "difficulty": "beginner",
+      "covers_concepts": [
+        "70a8cdbb-e096-47f1-84bc-94225b33ade6"
+      ],
+      "estimated_hours": 1.5,
+      "unique_learning_value": "Seed covering Matrix Inverses and Invertibility via book; Author's page for the textbook aligned with MIT 18.06. Contains problem solutions, errata, and supplementary notes.",
+      "why_selected": "seed file (offline mode) so learners without API keys can still produce a verifiable module for matrix-inverses-and-invertibility.",
+      "why_not_alternatives": "Rejected rival course (MIT OCW 18.06 Linear Algebra (Gilbert Strang)) for this node: teaches the same concept but through a different medium that does not reinforce the primary competency here. Packed together only when the deliverable demands both theory and implementation depth.",
+      "overlap_hash": null,
+      "evidence_sources": []
+    }
+  ]
+}
