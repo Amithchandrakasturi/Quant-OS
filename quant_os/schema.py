@@ -140,6 +140,79 @@ class Resource(BaseModel):
     evidence_sources: list[str] = Field(default_factory=list)
 
 
+class CurricularArtifactKind(str, Enum):
+    """Phases 10-15 of the design discussion: things a module produces that
+    are NOT concept nodes. Splitting these out keeps ``ConceptNode`` clean
+    (one assessable concept) while still typing the rest of the .md benchmarks.
+    """
+
+    PROJECT = "project"
+    PORTFOLIO_ARTIFACT = "portfolio_artifact"
+    COMPETITION_MILESTONE = "competition_milestone"
+    READING = "reading"
+
+
+class ProjectSize(str, Enum):
+    SMALL = "small"
+    MEDIUM = "medium"
+    LARGE = "large"
+    RESEARCH = "research"
+    PRODUCTION = "production"
+
+
+class Project(BaseModel):
+    """Per-module deliverable, sized from small to production (.md sec. 13)."""
+
+    id: UUID = Field(default_factory=uuid4)
+    title: str
+    size: ProjectSize
+    concept_ids: list[UUID] = Field(..., min_length=1)
+    description: str = Field(..., min_length=20)
+    deliverable: str = Field(..., description="Concrete, verifiable end-state.")
+    estimated_hours: float = Field(..., ge=0.25)
+
+
+class PortfolioArtifact(BaseModel):
+    """Year-scale build artefacts (.md sec. 14): trading engine, backtester,
+    optimisation framework, ML framework, etc.
+    """
+
+    id: UUID = Field(default_factory=uuid4)
+    title: str
+    artifact_kind: str = Field(..., description="trading_engine | backtester | optimiser | ml_framework | ...")
+    repo_url: str | None = None
+    concept_ids: list[UUID] = Field(default_factory=list)
+    acceptance_criteria: list[str] = Field(..., min_length=1)
+
+
+class CompetitionMilestone(BaseModel):
+    """Per-semester competitive-programming targets (.md sec. 11). Verifiable
+    by the platform's own rating history.
+    """
+
+    id: UUID = Field(default_factory=uuid4)
+    platform: str = Field(..., description="Codeforces | LeetCode | AtCoder | Kaggle | ...")
+    target_metric: str = Field(..., description="rating | problems_solved | medal | contest_count")
+    target_value: str
+    deadline_weeks: int = Field(..., ge=1, le=52)
+    concept_ids: list[UUID] = Field(default_factory=list)
+
+
+class Reading(BaseModel):
+    """Per-module reading list (.md sec. 16). Split by medium so the compiler
+    can target books vs papers vs docs without conflating them.
+    """
+
+    id: UUID = Field(default_factory=uuid4)
+    primary_books: list[str] = Field(default_factory=list)
+    classic_papers: list[str] = Field(default_factory=list)
+    modern_papers: list[str] = Field(default_factory=list)
+    lecture_notes: list[str] = Field(default_factory=list)
+    engineering_blogs: list[str] = Field(default_factory=list)
+    official_documentation: list[str] = Field(default_factory=list)
+    notes: str | None = None
+
+
 class CurriculumModule(BaseModel):
     id: UUID = Field(default_factory=uuid4)
     title: str
@@ -152,6 +225,13 @@ class CurriculumModule(BaseModel):
     deliverables: list[str] = Field(..., min_length=1)
     assessment: list[str] = Field(..., min_length=1)
     compiler_notes: str | None = None
+
+    # Phase B6 links to the new benchmark models. All optional: pre-B6
+    # concept.yaml keeps validating without them, and offline-ghost modules
+    # produce them only when the LLM (or a future scheduler) emits them.
+    project_ids: list[UUID] = Field(default_factory=list)
+    reading_list_id: UUID | None = None
+    competition_milestone_ids: list[UUID] = Field(default_factory=list)
 
 
 class EvaluationScore(BaseModel):
