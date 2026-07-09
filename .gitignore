@@ -4,3 +4,10 @@ __pycache__/
 *.py[cod]
 .env
 .env.*
+*.egg-info/
+out/
+out/modules/
+out/provenance/
+out/runs/
+out/degrees/
+.DS_Store

@@ -1,0 +1,96 @@
+# Hand-verified seed URLs for offline retrieval and unit tests.
+#
+# Each seed MUST be a real, currently-live resource you have manually opened
+# in a browser. Rules:
+#   - `url`         canonical landing page (NOT a deep link that 404s on redesign).
+#   - `last_verified` ISO date of the most recent HTTP probe recorded below.
+#   - `verified_by` persona who performed the verification (auditability).
+#   - `http_status` real result of the last HEAD/GET probe. A non-200 value
+#                  is acceptable IF the page is human-accessible (e.g. SIAM's
+#                  403 to bot UAs). The retriever treats 2xx/3xx as live.
+# Update all three fields together whenever you re-check.
+
+last_verified: 2026-07-09
+
+seeds:
+  - url: https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
+    title: "MIT OCW 18.06 Linear Algebra (Gilbert Strang)"
+    covers_slugs: ["*"]
+    resource_type: course
+    verified_by: amith
+    http_status: 200
+    notes: >
+      Canonical free video course + recitation notes. Covers the entire
+      elementary linear algebra curriculum including eigenvalues.
+
+  - url: https://math.mit.edu/~gs/linearalgebra/
+    title: "Introduction to Linear Algebra, 6e (Strang)"
+    covers_slugs: ["*"]
+    resource_type: book
+    verified_by: amith
+    http_status: 200
+    notes: >
+      Author's page for the textbook aligned with MIT 18.06. Contains
+      problem solutions, errata, and supplementary notes.
+
+  - url: https://link.springer.com/book/10.1007/978-3-031-41026-0
+    title: "Linear Algebra Done Right, 4e (Axler)"
+    covers_slugs: ["*"]
+    resource_type: book
+    verified_by: amith
+    http_status: 200
+    notes: >
+      Open-access proof-oriented treatment. Best for abstract vector spaces
+      and operator theory; less applied than Strang.
+
+  - url: https://epubs.siam.org/doi/book/10.1137/1.9780898719574
+    title: "Numerical Linear Algebra (Trefethen & Bau, SIAM)"
+    covers_slugs:
+      - eigenvalues-and-eigenvectors
+      - matrix-inverses-and-invertibility
+      - row-reduction-and-echelon-forms
+      - dimension-and-rank
+    resource_type: book
+    verified_by: amith
+    http_status: 403
+    notes: >
+      Canonical numerical LA reference. Has a focused lecture on the QR
+      algorithm and eigenvalue computation. http_status 403 reflects SIAM's
+      bot-gate; the page is human-accessible.
+
+  - url: https://numpy.org/doc/stable/
+    title: "NumPy documentation"
+    covers_slugs:
+      - vectors-and-vector-operations
+      - matrix-notation-and-multiplication
+      - eigenvalues-and-eigenvectors
+    resource_type: documentation
+    verified_by: amith
+    http_status: 200
+    notes: >
+      numpy.linalg.eig reference implementation. Used for the coding
+      deliverable of the eigenvalue module.
+
+  - url: https://github.com/numpy/numpy
+    title: "numpy/numpy GitHub repository"
+    covers_slugs:
+      - matrix-notation-and-multiplication
+      - eigenvalues-and-eigenvectors
+    resource_type: repository
+    verified_by: amith
+    http_status: 200
+    notes: >
+      Source for the linear algebra routines learners inspect during the
+      eigenvalue deliverable. Useful for reading real-world BLAS usage.
+
+  - url: https://arxiv.org/abs/2101.02078
+    title: "Lecture Notes on Numerical Linear Algebra (arXiv)"
+    covers_slugs:
+      - eigenvalues-and-eigenvectors
+      - row-reduction-and-echelon-forms
+    resource_type: paper
+    verified_by: amith
+    http_status: 200
+    notes: >
+      Open survey covering SVD, QR algorithm, and eigenvalue solvers.
+      Good bridge between theory and numerical practice.
