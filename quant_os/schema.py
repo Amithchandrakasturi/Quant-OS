@@ -132,7 +132,10 @@ class Resource(BaseModel):
     estimated_hours: float = Field(..., ge=0.25)
     unique_learning_value: str = Field(..., min_length=20)
     why_selected: str | None = None
-    why_not_alternatives: str | None = None
+    # Constitution P4: every recommendation must answer "why not another".
+    # Required at construction so pydantic itself rejects unjustified resources;
+    # the eval gate treats violations as failures, not warnings.
+    why_not_alternatives: str = Field(..., min_length=20)
     overlap_hash: str | None = None
     evidence_sources: list[str] = Field(default_factory=list)
 
